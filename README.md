@@ -294,8 +294,12 @@ em-trading-engine/
 
 ## Auteur
 
-**Reda Mikou**
+**Reda Mikou** — Macro Sales Trader (Makor Group), EDHEC Business School (Master in Management & MSc Data Science).
+Experience desk FX & Taux emergents (Natixis CIB, Attijariwafa CIB).
 
+- Portfolio et CV : https://redgainz.github.io/
+- LinkedIn : https://www.linkedin.com/in/reda-mikou-830410253/
+- Contact : reda.mikou@edhec.com
 
 ## Licence
 

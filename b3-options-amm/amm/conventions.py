@@ -57,8 +57,9 @@ B3_HOLIDAYS = np.array([
 
 def business_days_between(start: dt.date, end: dt.date) -> int:
     """Nombre de jours ouvres B3 dans ]start, end] (convention 'du')."""
-    s = np.datetime64(start, "D") + 1
-    e = np.datetime64(end, "D") + 1
+    one_day = np.timedelta64(1, "D")
+    s = np.datetime64(start, "D") + one_day
+    e = np.datetime64(end, "D") + one_day
     return int(np.busday_count(s, e, holidays=B3_HOLIDAYS))
 
 
